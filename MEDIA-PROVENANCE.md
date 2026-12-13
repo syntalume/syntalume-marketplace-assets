@@ -1,4 +1,14 @@
-# Syntalume 0.10.0 media provenance
+# Syntalume listing media
+
+## 0.12.0 · December 13, 2026
+
+The nine variant PNGs show the same TypeScript React sample in VS Code on macOS. The isolated development host used the 0.12.0 extension from the candidate VSIX. The editor area was captured after checking the selected theme and original trial deadline. The export retains the left 1366 pixels of the 1552 × 768 capture and scales to 1280 × 720.
+
+The JetBrains listing opens with the existing Noir workspace view. The four close-ups for Paper, Botanica, Frost and Void show a Python scratch file in PyCharm with the Islands interface. The QA plugin used the 0.12.0 themes, isolated license storage, sandbox billing and a capture listener. The listener checked the UI theme, editor scheme and entitlement before exporting the actual editor component. The source PNGs retain the top 1704 × 1065 pixels of the 1704 × 1586 capture, removing unused space below the sample. Listing copies are 1280 × 800. PyCharm’s spelling indicator remains visible.
+
+Only the nine variant images, four JetBrains source images and four corresponding uploads changed. The overview, icon specimens and older compatibility files keep their earlier provenance. No customer project or license details appear in the samples.
+
+## 0.10.0 media provenance
 
 Cutover set prepared 2026-08-24. This record distinguishes genuine application
 captures from permitted mechanical processing.
