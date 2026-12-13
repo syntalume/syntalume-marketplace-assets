@@ -3,11 +3,9 @@
 Public media used by the Syntalume (formerly Auralis) VS Code Marketplace
 listing and marketing site.
 
-> **Candidate status:** the 31 editor PNGs match the privacy-clean capture inventory
-> used by the source candidate. Existing records describe real VS Code and
-> PyCharm captures; no replacement editor interfaces were generated.
-> Final visual approval must cover the remediated package actually published.
-> See [provenance and limitations](MEDIA-PROVENANCE.md).
+> **0.12.0 listing candidate** · Nine VS Code theme previews and four PyCharm
+> previews now use December 13 captures. The two workspace views and icon specimens are
+> unchanged. See [capture details and limitations](MEDIA-PROVENANCE.md).
 >
 > Both legacy GIF URLs remain only for historical link compatibility. They
 > loop indefinitely and are retired from current README, website, onboarding,
