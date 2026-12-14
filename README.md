@@ -1,4 +1,4 @@
-# Syntalume Marketplace Assets
+# Syntalume™ Marketplace Assets
 
 Public media used by the Syntalume (formerly Auralis) VS Code Marketplace
 listing and marketing site.
@@ -44,3 +44,9 @@ Run `node scripts/check-media.js`, `python3 scripts/test-decode-media.py`, and `
 ## Icon specimen sheets
 
 `file-icon-samples.png` and `product-icon-samples.png` are labelled vector specimen sheets, not application screenshots. Their SVG sources are in `specimens/`; the glyph paths come directly from the shipped Syntalume icon sets. They show enlarged glyphs without reconstructing editor UI. The inventory contains 31 editor PNGs, two specimen PNGs, and two archival GIFs.
+
+## Trademark artwork
+
+Use the [dark-text wordmark](brand/syntalume-lockup-primary-tm.svg) on light backgrounds and the [light-text wordmark](brand/syntalume-lockup-reversed-tm.svg) on dark backgrounds. Both include a vector ™. Keep the standalone icon unchanged at small sizes.
+
+Syntalume™ is a trademark of Mbanwi Ventures LLC. All rights reserved.
